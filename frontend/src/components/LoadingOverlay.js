@@ -1,4 +1,5 @@
 import React from 'react';
+//this is overlay
 
 const LoadingOverlay = () => {
   return (
@@ -15,7 +16,7 @@ const LoadingOverlay = () => {
         <p className="text-gray-600 mb-6">Our AI is examining the image for disease patterns...</p>
 
         <div className="w-full bg-gray-200 rounded-full h-2 mb-4">
-          <div className="bg-gradient-to-r from-emerald-500 to-green-500 h-2 rounded-full animate-pulse" style={{width: '70%'}}></div>
+          <div className="bg-gradient-to-r from-emerald-500 to-green-500 h-2 rounded-full animate-pulse" style={{ width: '70%' }}></div>
         </div>
 
         <div className="space-y-2 text-sm text-gray-500">
