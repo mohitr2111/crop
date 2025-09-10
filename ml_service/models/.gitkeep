@@ -1,0 +1,21 @@
+# Models Directory
+
+This directory is for storing your AI model files (.h5 format).
+
+## How to Add Models
+
+1. Place your trained model files (*.h5) in this directory
+2. Update the class names in `simple_server.py` if needed
+3. Restart the ML service to load new models
+
+## Supported Formats
+- TensorFlow/Keras models (.h5)
+- Input size: 224x224x3 (RGB images)
+
+## Example Structure
+```
+models/
+├── crop_disease_model.h5
+├── plant_health_model.h5
+└── pest_detection_model.h5
+```
